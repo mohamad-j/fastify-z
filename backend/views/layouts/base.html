@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title | default('My Fastify App') }}</title>
+    {% block head %}{% endblock %}
+    <!-- Injected styles -->
+    {{ renderStyles(view_public_path) | safe }}
+</head>
+<body>
+    <!-- Page content (server-side rendered) -->
+    {% block content %}
+    <!-- Default: Empty, override in child templates -->
+    {% endblock %}
+    
+    <!-- Vue app mount point (for client-side interactivity) -->
+    <div id="app" data-page="{{ view_public_path | default('pages/main') }}"></div>
+    
+    {% block scripts %}
+    <!-- Scripts are injected by Nunjucks globals -->
+    {{ renderScripts(view_public_path) | safe }}
+    
+    <!-- Dev reload client (only in development) -->
+    {% if isDev %}
+    <script src="/public/dev-reload.js"></script>
+    {% endif %}
+    {% endblock %}
+</body>
+</html>

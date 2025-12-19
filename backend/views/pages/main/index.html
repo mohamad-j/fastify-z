@@ -1,0 +1,54 @@
+{% extends "layouts/base.html" %}
+
+{% block head %}
+    <meta name="description" content="Welcome to our awesome Fastify application!">
+    <style>
+        .features-section {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            margin-top: 2rem;
+            border-radius: 8px;
+        }
+        .feature-item {
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 4px solid #667eea;
+            border-radius: 4px;
+        }
+        .feature-item h3 {
+            margin: 0 0 0.5rem 0;
+            color: #fff;
+        }
+        .feature-item p {
+            margin: 0;
+            opacity: 0.9;
+        }
+    </style>
+{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h2>{{ pageTitle }}</h2>
+    <p>{{ leadText }}</p>
+</div>
+<h1>TESTTTTT</h1>
+<!-- Server-side rendered features from service.js -->
+<div class="features-section">
+    <h3 style="margin-top: 0; color: #fff;">Key Features</h3>
+    {% for feature in features %}
+    <div class="feature-item">
+        <h3>{{ feature.title }}</h3>
+        <p>{{ feature.description }}</p>
+    </div>
+    {% endfor %}
+</div>
+
+<!-- Vue app will mount here and use pageProps data -->
+<div id="app" data-page="{{ view_public_path | default('pages/main') }}"></div>
+
+<script>
+    // Make server data accessible to Vue component
+    window.__PAGE_DATA__ = {{ pageProps | safe }};
+</script>
+{% endblock %}

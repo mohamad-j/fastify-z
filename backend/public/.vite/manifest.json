@@ -1,0 +1,54 @@
+{
+  "__plugin-vue_export-helper-DiG541PK.js": {
+    "file": "assets/chunks/_plugin-vue_export-helper-DiG541PK.js",
+    "name": "_plugin-vue_export-helper"
+  },
+  "pages/about/main.js": {
+    "file": "pages/about/js/about-CRsyf824.js",
+    "name": "about",
+    "src": "pages/about/main.js",
+    "isEntry": true,
+    "imports": [
+      "__plugin-vue_export-helper-DiG541PK.js"
+    ],
+    "css": [
+      "pages/about/assets/about-VsZq2Xxh.css"
+    ]
+  },
+  "pages/contact/main.js": {
+    "file": "pages/contact/js/contact-CNn5Sc-U.js",
+    "name": "contact",
+    "src": "pages/contact/main.js",
+    "isEntry": true,
+    "imports": [
+      "__plugin-vue_export-helper-DiG541PK.js"
+    ],
+    "css": [
+      "pages/contact/assets/contact-CGgDLojB.css"
+    ]
+  },
+  "pages/main/main.js": {
+    "file": "pages/main/js/main-3BQ9o1Vq.js",
+    "name": "main",
+    "src": "pages/main/main.js",
+    "isEntry": true,
+    "imports": [
+      "__plugin-vue_export-helper-DiG541PK.js"
+    ],
+    "css": [
+      "pages/main/assets/main-Y_5hBiM2.css"
+    ]
+  },
+  "pages/services/main.js": {
+    "file": "pages/services/js/services-D3Ffd2yq.js",
+    "name": "services",
+    "src": "pages/services/main.js",
+    "isEntry": true,
+    "imports": [
+      "__plugin-vue_export-helper-DiG541PK.js"
+    ],
+    "css": [
+      "pages/services/assets/services-Chcmrg0_.css"
+    ]
+  }
+}
