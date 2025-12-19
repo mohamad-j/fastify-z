@@ -1,4 +1,4 @@
-# 🚀 Nestless Fastify - Full-Stack Vue + Fastify Application
+# 🚀 FASTIFY-Z - Full-Stack Vue + Fastify Application
 
 A modern, high-performance full-stack web application built with **Vue.js 3**, **Fastify**, and **Vite**. Features intelligent development tools, real-time hot reloading, and advanced metrics monitoring.
 
